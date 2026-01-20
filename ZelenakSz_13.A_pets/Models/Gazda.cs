@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace ZelenakSz_13.A_pets.Models;
 
-public partial class Gazdum
+public partial class Gazda
 {
     public int Id { get; set; }
 

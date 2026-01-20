@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZelenakSz_13.A_pets")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+336a8b5ac0519f14f049e5c9bbac8242af3b3076")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZelenakSz_13.A_pets")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZelenakSz_13.A_pets")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

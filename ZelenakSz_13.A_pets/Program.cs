@@ -1,5 +1,6 @@
 
 using System.Text.Json.Serialization;
+using ZelenakSz_13.A_pets.Models;
 
 namespace ZelenakSz_13.A_pets
 {
@@ -16,6 +17,7 @@ namespace ZelenakSz_13.A_pets
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
             builder.Services.AddControllers().AddJsonOptions(x => x.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles);
+            builder.Services.AddDbContext<PetsContext>();
 
             var app = builder.Build();
 

@@ -17,7 +17,7 @@ public partial class Kutya
 
     public DateTime Rogzitve { get; set; }
 
-    public virtual Fajtum Fajta { get; set; } = null!;
+    public virtual Fajta Fajta { get; set; } = null!;
 
-    public virtual Gazdum Gazda { get; set; } = null!;
+    public virtual Gazda Gazda { get; set; } = null!;
 }

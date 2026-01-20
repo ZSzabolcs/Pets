@@ -15,9 +15,9 @@ public partial class PetsContext : DbContext
     {
     }
 
-    public virtual DbSet<Fajtum> Fajta { get; set; }
+    public virtual DbSet<Fajta> Fajta { get; set; }
 
-    public virtual DbSet<Gazdum> Gazda { get; set; }
+    public virtual DbSet<Gazda> Gazda { get; set; }
 
     public virtual DbSet<Kutya> Kutyas { get; set; }
 
@@ -27,7 +27,7 @@ public partial class PetsContext : DbContext
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        modelBuilder.Entity<Fajtum>(entity =>
+        modelBuilder.Entity<Fajta>(entity =>
         {
             entity.HasKey(e => e.Id).HasName("PRIMARY");
 
@@ -44,7 +44,7 @@ public partial class PetsContext : DbContext
             entity.Property(e => e.Szarmazas).HasMaxLength(64);
         });
 
-        modelBuilder.Entity<Gazdum>(entity =>
+        modelBuilder.Entity<Gazda>(entity =>
         {
             entity.HasKey(e => e.Id).HasName("PRIMARY");
 
